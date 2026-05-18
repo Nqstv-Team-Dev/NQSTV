@@ -1770,6 +1770,9 @@ body:has(.loader:not(.is-hidden)) {
 
 .service-card {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
     min-height: 170px;
     padding: 68px 18px 20px;
     background: #f8fdff;
@@ -1852,6 +1855,37 @@ body:has(.loader:not(.is-hidden)) {
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
+}
+
+.service-card-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 34px;
+    margin-top: auto;
+    padding: 8px 14px;
+    border: 1px solid rgba(19, 140, 155, 0.24);
+    border-radius: 999px;
+    background: rgba(47, 203, 211, 0.12);
+    color: var(--accent-deep);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    line-height: 1;
+    text-transform: uppercase;
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.service-card:hover .service-card-action,
+.service-card:focus-visible .service-card-action {
+    background: linear-gradient(135deg, #2fcbd3 0%, #138c9b 100%);
+    border-color: transparent;
+    color: #ffffff;
+    transform: translateY(-1px);
 }
 
 .service-card-link {
