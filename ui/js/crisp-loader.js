@@ -18,7 +18,7 @@
 
         crispLoaded = true;
         window.$crisp = window.$crisp || [];
-        window.CRISP_WEBSITE_ID = "ff804b92-b2a3-4163-9eb2-6fcae561efd8";
+        window.CRISP_WEBSITE_ID = "8decaf0f-4909-4498-931f-88285395d7ad";
 
         var script = document.createElement("script");
         script.src = crispScriptUrl;
