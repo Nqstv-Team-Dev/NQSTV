@@ -35,7 +35,7 @@ A professional company portfolio website for **NQSTV**, a design, construction, 
 ## Performance
 
 Lighthouse audit scores:
-
+                                                      
 | Metric | Score |
 |---|---|
 | Performance | 99 |
@@ -43,6 +43,13 @@ Lighthouse audit scores:
 | Best Practices | 100 |
 | SEO | 91 |
 
+Lighthouse score from Inspect Element:                               
+| Metric | Score |
+|---|---|
+| Performance | 47 |
+| Accessibility | 90 |
+| Best Practices | 96 |
+| SEO | 100|
 ---
 
 ## Project Structure
